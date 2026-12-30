@@ -1,0 +1,46 @@
+
+PROJECT: An Automated Evaluation Framework for Assessing
+the Reliability of Large Language Model-Based Question
+Answering Systems
+
+EXPERIMENT SUMMARY
+
+Dataset:
+Total questions evaluated: 10
+
+Traditional Evaluation Metrics:
+Correctness (ROUGE-L): 59.62%
+Relevance (TF-IDF): 14.61%
+Relevance (ROUGE-L): 38.67%
+Faithfulness (ROUGE-L): 15.59%
+
+LLM-as-a-Judge Evaluation:
+Average correctness: 98%
+Average relevance: 100%
+Average faithfulness: 100%
+
+Performance:
+Average response latency: 2.86 seconds
+
+Failure Analysis:
+Total questions flagged: 8
+Total questions evaluated: 10
+Failure identification thresholds:
+Correctness < 0.30
+Combined relevance < 0.20
+Faithfulness < 0.20
+
+Database:
+SQLite evaluation records: 10
+
+Result:
+The framework successfully completed batch evaluation
+of all 10 questions and generated traditional evaluation
+scores, LLM Judge scores, reliability analysis and
+failure-case reports.
+
+Research limitation:
+The experiment uses a small 10-question dataset.
+Traditional lexical metrics and LLM Judge scores measure
+different aspects of answer quality. Further validation
+using human annotations and a larger dataset is required.

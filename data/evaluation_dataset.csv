@@ -1,0 +1,12 @@
+
+question,expected_answer
+"What is Artificial Intelligence?","Artificial Intelligence is a field of computer science focused on creating systems that perform tasks requiring human intelligence."
+"What is Machine Learning?","Machine Learning is a branch of AI that enables computers to learn patterns from data."
+"What is a Large Language Model?","A Large Language Model is an AI model trained on large amounts of text to understand and generate human language."
+"What is RAG?","Retrieval-Augmented Generation retrieves information from external documents and provides it as context to a language model."
+"What is hallucination in LLMs?","Hallucination occurs when a language model generates incorrect or unsupported information."
+"What is correctness in LLM evaluation?","Correctness measures whether a generated answer matches the expected or reference answer."
+"What is relevance in LLM evaluation?","Relevance measures whether a generated answer addresses the user's question."
+"What is faithfulness in RAG?","Faithfulness measures whether a generated answer is supported by the retrieved context."
+"What is response latency?","Response latency measures the time taken by a system to generate a response."
+"Why is LLM reliability important?","LLM reliability is important because users need accurate, relevant and trustworthy AI-generated answers."

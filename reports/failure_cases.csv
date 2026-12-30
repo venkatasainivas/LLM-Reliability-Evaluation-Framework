@@ -1,0 +1,9 @@
+Question,Generated Answer,Correctness,Relevance,Faithfulness,Identified Issues
+What is Artificial Intelligence?,"Based on the provided context, Artificial Intelligence (AI) is a field of computer science focused on creating systems that perform tasks requiring human intelligence.",85.71,38.01,14.73,Low faithfulness
+What is a Large Language Model?,"Based on the provided context, Large Language Models (LLMs) are artificial intelligence systems trained on large text datasets.",36.84,33.58,11.21,Low faithfulness
+What is RAG?,"Based on the provided context, Retrieval-Augmented Generation (RAG) is a technique that combines information retrieval with language model generation.",32.43,24.27,16.38,Low faithfulness
+What is hallucination in LLMs?,Hallucinations are responses produced by Large Language Models that contain incorrect or unsupported information.,56.0,10.0,13.85,"Low relevance, Low faithfulness"
+What is correctness in LLM evaluation?,Correctness measures whether a generated answer is factually accurate compared with the expected answer.,69.23,14.37,10.37,"Low relevance, Low faithfulness"
+What is relevance in LLM evaluation?,Relevance measures whether the generated response directly addresses the user's question.,78.26,11.38,8.89,"Low relevance, Low faithfulness"
+What is faithfulness in RAG?,"Based on the provided context, faithfulness measures whether the answer is supported by the information provided in the retrieved context.",62.5,26.89,15.7,Low faithfulness
+What is response latency?,Response latency measures the time taken by the system to generate an answer.,76.92,32.79,18.57,Low faithfulness

@@ -1,0 +1,27 @@
+Large Language Model Reliability
+
+Large Language Models (LLMs) are artificial
+intelligence systems trained on large text datasets.
+
+LLM reliability refers to the ability of a model
+to generate accurate, consistent, relevant and
+trustworthy responses.
+
+LLMs can sometimes produce hallucinations.
+Hallucinations are responses that contain
+incorrect or unsupported information.
+
+Evaluating LLM reliability helps identify
+incorrect answers and improve the quality
+of AI-powered question answering systems.
+
+Machine Learning
+
+Machine Learning is a branch of Artificial Intelligence.
+It enables computers to learn patterns from data and improve
+their performance without being explicitly programmed for
+every individual task.
+
+Machine Learning systems use training data to identify
+patterns, make predictions, classify information, and
+support decision-making.

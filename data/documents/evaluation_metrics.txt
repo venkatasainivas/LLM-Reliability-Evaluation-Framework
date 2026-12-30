@@ -1,0 +1,16 @@
+Evaluation Metrics for LLM Systems
+
+Correctness measures whether a generated answer
+is factually accurate compared with the expected answer.
+
+Relevance measures whether the generated response
+directly addresses the user's question.
+
+Faithfulness measures whether the answer is supported
+by the information provided in the retrieved context.
+
+Response latency measures the time taken by the
+system to generate an answer.
+
+These metrics help evaluate the reliability and
+performance of question answering systems.

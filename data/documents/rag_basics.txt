@@ -1,0 +1,49 @@
+
+Artificial Intelligence
+
+Artificial Intelligence (AI) is a field of computer science
+focused on creating systems that perform tasks requiring
+human intelligence.
+AI systems can perform tasks such as reasoning,
+problem-solving, learning, decision-making,
+and understanding language.
+
+
+
+
+
+
+Machine Learning
+
+Machine Learning is a branch of Artificial Intelligence.
+It enables computers to learn patterns from data and improve
+their performance without being explicitly programmed for
+every individual task.
+Machine Learning systems use training data to identify
+patterns, make predictions, classify information, and
+support decision-making.
+
+
+
+
+
+
+
+Retrieval Augmented Generation
+
+Retrieval-Augmented Generation (RAG) is a
+technique that combines information retrieval
+with language model generation.
+First, the system searches an external knowledge
+source for information relevant to the question.
+Next, the retrieved information is provided to
+the language model as context.
+
+
+
+
+Finally, the language model generates an answer
+based on the question and retrieved context.
+
+RAG can help reduce hallucinations by grounding
+generated responses in external information.

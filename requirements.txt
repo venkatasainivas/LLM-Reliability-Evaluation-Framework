@@ -1,0 +1,13 @@
+
+streamlit
+pandas
+numpy
+scikit-learn
+nltk
+plotly
+python-dotenv
+requests
+rouge-score
+pytest
+google-genai
+matplotlib
